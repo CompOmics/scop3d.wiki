@@ -10,12 +10,12 @@ Figures are currently not generated.
 
 ## Requirements
 
-'command_line.py' was written with Python2.7.
-A local installation of emboss is needed (http://www.bioinformatics.nl/emboss-explorer/).
-You will have to adjust your emboss-location in the script at lines 66, 81, 145 and 384.
-[Muscle](http://drive5.com/muscle/) is needed.
-[Biopython](http://biopython.org/wiki/Main_Page) is needed.
-[Weblogo](http://weblogo.berkeley.edu/) is needed.
+* 'command_line.py' was written with Python2.7.
+* A local installation of [emboss](http://www.bioinformatics.nl/emboss-explorer/) is needed.
+  You will have to adjust your emboss-location in the script at lines 66, 81, 145 and 384.
+* [Muscle](http://drive5.com/muscle/).
+* [Biopython](http://biopython.org/wiki/Main_Page).
+* [Weblogo](http://weblogo.berkeley.edu/).
 
 ## Keep in mind
 
