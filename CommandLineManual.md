@@ -5,7 +5,7 @@
 Emboss is now used to calculate the consensus sequence -> there is no more need to set a threshold
 For each possible sequence pair, the percentage of sequence identity and similarity is given in the files identity_percentage and similarity_percentage, respectively. (This calculation might take some time.)
 Within the structure part, you can now either opt to choose the chains for which you would like to adjust the B-values or this choice can be made for you (the B-values of the chain with the highest sequence identity with the consensus sequence are replaced).
-B-values which are not replaced now have the arbitrary value 120.
+B-values which are not replaced now have the arbitrary value _120_.
 Figures are currently not generated.
 
 ## Requirements
