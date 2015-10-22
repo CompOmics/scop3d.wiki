@@ -10,7 +10,7 @@ Figures are currently not generated.
 
 ## Requirements
 
-* 'command_line.py' was written with Python2.7.
+* `command_line.py` was written with Python2.7.
 * A local installation of [emboss](http://www.bioinformatics.nl/emboss-explorer/) is needed.
   You will have to adjust your emboss-location in the script at lines 66, 81, 145 and 384.
 * [Muscle](http://drive5.com/muscle/).
