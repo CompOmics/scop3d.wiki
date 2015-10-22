@@ -1,6 +1,6 @@
 Welcome to the scop3d wiki!
 
-Note that there are two versions of scop3d at the moment; a graphical user interface version and a command line script.
+Note that there are two versions of scop3d at the moment; a graphical user interface and a command line script.
 
 This wiki consists of the following pages:
 
