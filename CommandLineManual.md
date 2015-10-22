@@ -1,6 +1,6 @@
 # Command line version manual
 
-## Important changes
+## Differences with the graphical user interface version
 
 [Emboss](http://www.bioinformatics.nl/emboss-explorer/) is now used to calculate the consensus sequence -> there is no more need to set a threshold
 For each possible sequence pair, the percentage of sequence identity and similarity is given in the files _identity_percentage_ and _similarity_percentage_, respectively (this calculation might take some time).
