@@ -1,0 +1,23 @@
+# Command line version manual
+
+## Important changes
+
+Emboss is now used to calculate the consensus sequence -> there is no more need to set a threshold
+For each possible sequence pair, the percentage of sequence identity and similarity is given in the files identity_percentage and similarity_percentage, respectively. (This calculation might take some time.)
+Within the structure part, you can now either opt to choose the chains for which you would like to adjust the B-values or this choice can be made for you (the B-values of the chain with the highest sequence identity with the consensus sequence are replaced).
+B-values which are not replaced now have the arbitrary value 120.
+Figures are currently not generated.
+
+## Requirements
+
+'command_line.py' was written with Python2.7.
+A local installation of emboss is needed (http://www.bioinformatics.nl/emboss-explorer/).
+You will have to adjust your emboss-location in the script at lines 66, 81, 145 and 384.
+[Muscle](http://drive5.com/muscle/) is needed.
+[Biopython](http://biopython.org/wiki/Main_Page) is needed.
+[Weblogo](http://weblogo.berkeley.edu/) is needed.
+
+## Keep in mind
+
+If you rerun the script with the same data and in the same directory, you first have to remove the directory pairwise_alignments which was created during your previous run.
+If your sequence is spread over several chains within your pdb-entry, only the chain which has the highest sequence identity to the consensus sequence is adjusted. If you would like to adjust all your chains, you will have to give this information in the input.
