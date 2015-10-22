@@ -19,5 +19,5 @@ Figures are currently not generated.
 
 ## Keep in mind
 
-If you rerun the script with the same data and in the same directory, you first have to remove the directory pairwise_alignments which was created during your previous run.
+If you rerun the script with the same data and in the same directory, you first have to remove the directory _pairwise_alignments_ which was created during your previous run.
 If your sequence is spread over several chains within your pdb-entry, only the chain which has the highest sequence identity to the consensus sequence is adjusted. If you would like to adjust all your chains, you will have to give this information in the input.
